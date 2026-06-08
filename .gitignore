@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+
+venv/
+__pycache__/
+*.pyc
+
+data/
+artifacts/
+
+*.pkl
